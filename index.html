@@ -121,6 +121,7 @@ p{margin:0}
 .event{display:grid;grid-template-columns:260px minmax(0,1fr);gap:28px;align-items:start}
 .ev-meta{display:flex;flex-direction:column;gap:8px;padding-top:6px;border-top:3px solid var(--route)}
 .ev-when{font-family:var(--mono);font-size:.74rem;color:var(--stop);padding-top:8px}
+.ev-full{font-size:.8rem;color:var(--ink-2);margin-top:-4px}
 .ev-meta h3{font-size:1.3rem;font-weight:750;font-stretch:106%}
 .ev-meta p:last-child{font-size:.9rem;color:var(--ink-2)}
 .ev-photos{display:flex;gap:10px;min-width:0}
@@ -300,7 +301,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div>
       <p class="eyebrow">Ph.D. Candidate · Industrial Engineering</p>
       <h1>Chinonso Okorie<span>Operations research for the vehicles that keep cities running</span></h1>
-      <p class="lede">I build mathematical optimization models, custom algorithms and machine learning models for <b>public transportation, shared mobility and micro-mobility, supply chain &amp; logistics, and airline operations</b>, including electric garbage-truck routing and charging infrastructure planning. I have 4+ years of experience across transit, ridesourcing, airline and transportation consulting work. I have a proven track record of implementing production-ready Python, OR, and ML models, with demonstrated computational efficiency and business cost savings. I am a Ph.D. candidate at the <b>FAMU-FSU College of Engineering, Florida A&amp;M University</b>, advised by <a href="https://sites.google.com/view/yanshuosun/home" target="_blank" rel="noopener">Dr. Yanshuo Sun</a>.</p>
+      <p class="lede">I build mathematical optimization models, custom algorithms and machine learning models for <b>public transportation, shared mobility and micro-mobility, supply chain &amp; logistics, and airline operations</b>, including electric garbage-truck routing and charging infrastructure planning. I have 4+ years of experience across transit, ridesourcing, airline and transportation consulting work. I have a proven track record of implementing production-ready Python, operations research (OR), and machine learning (ML) models, with demonstrated computational efficiency and business cost savings. I am a Ph.D. candidate at the <b>Florida A&amp;M University–Florida State University (FAMU-FSU) College of Engineering, Florida A&amp;M University (FAMU)</b>, advised by <a href="https://sites.google.com/view/yanshuosun/home" target="_blank" rel="noopener">Dr. Yanshuo Sun</a>.</p>
       <div class="cta">
         <a class="btn primary" href="#publications">Read my research</a>
         <a class="btn" href="Chinonso_Okorie_CV.pdf" target="_blank" rel="noopener">Download CV</a>
@@ -339,9 +340,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="about">
         <div class="prose">
           <p>I design optimization models and algorithms that help cities run their vehicle fleets better. Efficient routes and schedules mean fewer miles driven, lower operating costs and lower emissions. Well-designed service zones mean more reliable public transportation and shared-mobility services for the riders who depend on them.</p>
-          <p>Presently, I am a Ph.D. candidate in <a href="https://eng.famu.fsu.edu/ime" target="_blank" rel="noopener">Industrial Engineering</a> at the <a href="https://eng.famu.fsu.edu/" target="_blank" rel="noopener">FAMU-FSU College of Engineering</a>, Florida A&amp;M University, where I work in the Transportation System Optimization (TSO) Lab advised by <a href="https://sites.google.com/view/yanshuosun/home" target="_blank" rel="noopener">Professor Yanshuo Sun</a>. My dissertation, <em>Optimization Models for Charging Infrastructure Planning and Districting in Solid Waste Collection</em>, uses the City of Tallahassee's waste collection service as a real-world case study. I build mixed-integer and bi-level programs, then design decomposition heuristics and column-generation algorithms that solve them at city scale.</p>
-          <p>Part of my dissertation, a bi-level model for multi-period charging infrastructure planning, is a research collaboration with Professor Zhi-Long Chen of the Robert H. Smith School of Business at the University of Maryland. I also collaborate with the University of Texas at Austin on transit demand estimation for the Florida Department of Transportation, and with the University of North Florida on fare capping research for the Jacksonville Transportation Authority.</p>
-          <p>Beyond research, I teach operations research and data engineering courses as a graduate teaching assistant, and I review papers for the TRB Annual Meeting and the BTR Conference.</p>
+          <p>Presently, I am a Ph.D. candidate in <a href="https://eng.famu.fsu.edu/ime" target="_blank" rel="noopener">Industrial Engineering</a> at the <a href="https://eng.famu.fsu.edu/" target="_blank" rel="noopener">FAMU-FSU College of Engineering</a>, Florida A&amp;M University, where I work in the Transportation System Optimization (TSO) Lab advised by <a href="https://sites.google.com/view/yanshuosun/home" target="_blank" rel="noopener">Professor Yanshuo Sun</a>. My dissertation, <em>Optimization Models for Charging Infrastructure Planning and Districting in Solid Waste Collection</em>, uses the waste collection service of the City of Tallahassee's Community Beautification and Waste Management (CBWM) department as a real-world case study. I build mixed-integer and bi-level programs, then design decomposition heuristics and column-generation algorithms that solve them at city scale.</p>
+          <p>Part of my dissertation, a bi-level model for multi-period charging infrastructure planning, is a research collaboration with Professor Zhi-Long Chen of the Robert H. Smith School of Business at the University of Maryland. I also collaborate with the University of Texas at Austin (UT Austin) on transit demand estimation for the Florida Department of Transportation (FDOT), and with the University of North Florida (UNF) on fare capping research for the Jacksonville Transportation Authority (JTA).</p>
+          <p>Beyond research, I teach operations research and data engineering courses as a graduate teaching assistant, and I review papers for the Transportation Research Board (TRB) Annual Meeting and the Bridging Transportation Researchers (BTR) Conference.</p>
         </div>
         <div>
           <p class="eyebrow" style="margin-bottom:18px">Education</p>
@@ -361,13 +362,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="stop-head"><span class="dot"></span><p class="eyebrow">Research focus</p><h2>Core Research Domains</h2></div>
       <p class="intro">I work in the Transportation System Optimization (TSO) Lab led by <a href="https://sites.google.com/view/yanshuosun/home" target="_blank" rel="noopener">Dr. Yanshuo Sun</a>, which uses integer programming, probabilistic optimization and machine learning to study transportation systems. These are the areas I contribute to, and what I have done in each.</p>
       <div class="areas">
-        <article class="area"><p class="code">DOMAIN</p><h3>Public Transportation</h3><p>Planning and operating transit and ADA paratransit services.</p><p class="mine"><b>My work:</b> paratransit districting models, FDOT transit demand study, JTA fare capping study.</p></article>
+        <article class="area"><p class="code">DOMAIN</p><h3>Public Transportation</h3><p>Planning and operating transit and Americans with Disabilities Act (ADA) paratransit services.</p><p class="mine"><b>My work:</b> paratransit districting models, FDOT transit demand study, JTA fare capping study.</p></article>
         <article class="area"><p class="code">DOMAIN</p><h3>Supply Chain &amp; Logistics</h3><p>Routing, scheduling and facility decisions for fleets that move goods and materials.</p><p class="mine"><b>My work:</b> routing and scheduling electric garbage trucks in municipal solid waste collection.</p></article>
         <article class="area"><p class="code">DOMAIN</p><h3>Transport Networks</h3><p>How the structure of a road or service network shapes the best decisions on it.</p><p class="mine"><b>My work:</b> comparing real road-network and virtual-link models for truck routing; network-based districting formulations.</p></article>
         <article class="area"><p class="code">DOMAIN</p><h3>Shared Mobility &amp; Micro-mobility</h3><p>Shared-ride, on-demand and micro-mobility services that pool trips or vehicles across many riders.</p><p class="mine"><b>My work:</b> zone design for shared-ride, door-to-door paratransit, cutting trips that cross zone boundaries.</p></article>
         <article class="area"><p class="code">DOMAIN</p><h3>Environmental Sustainability</h3><p>Lower-emission fleets and the infrastructure they need.</p><p class="mine"><b>My work:</b> electrifying garbage-truck fleets and planning charging stations over multiple years.</p></article>
         <article class="area"><p class="code">METHOD</p><h3>Operations Research</h3><p>Mixed-integer, bi-level and stochastic programming, with custom algorithms.</p><p class="mine"><b>My work:</b> decomposition heuristics and column generation solving large instances within 2% of optimal.</p></article>
-        <article class="area"><p class="code">METHOD</p><h3>Machine Learning &amp; AI</h3><p>Prediction and classification models that support planning decisions.</p><p class="mine"><b>My work:</b> airline destination recommender (AUC 0.95) and aircraft turn-time regression.</p></article>
+        <article class="area"><p class="code">METHOD</p><h3>Machine Learning &amp; Artificial Intelligence (AI)</h3><p>Prediction and classification models that support planning decisions.</p><p class="mine"><b>My work:</b> airline destination recommender (area under the curve, AUC, of 0.95) and aircraft turn-time regression.</p></article>
         <article class="area"><p class="code">METHOD</p><h3>Big Data Analytics</h3><p>Large operational and commercial mobility datasets.</p><p class="mine"><b>My work:</b> American Airlines booking and flight data; data-as-a-service mobility data for Florida transit agencies.</p></article>
       </div>
       <p class="lab"><span class="mono">Lab</span><a href="https://sites.google.com/view/yanshuosun/team" target="_blank" rel="noopener">TSO Lab team · Ph.D. student since Fall 2022</a><a href="https://sites.google.com/view/yanshuosun/research" target="_blank" rel="noopener">Group projects</a></p>
@@ -431,10 +432,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <p class="intro">The optimization solvers, programming languages, data tools and research methods I use in my research and projects.</p>
       <div class="skills">
         <div class="sk"><h3>Research Methods</h3><div class="chips"><span>Operations Research</span><span>Mathematical Optimization</span><span>Big Data Analytics</span><span>Statistical Modeling</span><span>Causal Inference</span><span>Predictive Modeling</span></div></div>
-        <div class="sk"><h3>Optimization &amp; Modeling</h3><div class="chips"><span>Gurobi</span><span>CPLEX</span><span>FICO Xpress</span><span>GAMS / GAMSPy</span><span>MIP / MIQP / MINLP</span><span>Bi-level Programming</span><span>Heuristics &amp; Metaheuristics</span><span>Decomposition Methods</span><span>Column Generation</span><span>Large-Scale Optimization</span></div></div>
-        <div class="sk"><h3>Programming Languages</h3><div class="chips"><span>Python</span><span>SQL</span><span>MATLAB</span><span>R</span><span>Java</span></div></div>
+        <div class="sk"><h3>Optimization &amp; Modeling</h3><div class="chips"><span>Gurobi</span><span>CPLEX</span><span>FICO Xpress</span><span>GAMS (General Algebraic Modeling System) / GAMSPy</span><span>Mixed-Integer Programming (MIP)</span><span>Mixed-Integer Quadratic Programming (MIQP)</span><span>Mixed-Integer Nonlinear Programming (MINLP)</span><span>Bi-level Programming</span><span>Heuristics &amp; Metaheuristics</span><span>Decomposition Methods</span><span>Column Generation</span><span>Large-Scale Optimization</span></div></div>
+        <div class="sk"><h3>Programming Languages</h3><div class="chips"><span>Python</span><span>SQL (Structured Query Language)</span><span>MATLAB</span><span>R</span><span>Java</span></div></div>
         <div class="sk"><h3>Data &amp; Machine Learning</h3><div class="chips"><span>Pandas</span><span>NumPy</span><span>SciPy</span><span>Scikit-learn</span><span>TensorFlow</span><span>Keras</span><span>PyTorch</span><span>LightGBM</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly / Dash</span><span>Snowflake</span><span>Databricks</span></div></div>
-        <div class="sk"><h3>BI &amp; Productivity</h3><div class="chips"><span>Power BI</span><span>Excel (Power Query / Pivot)</span><span>Git</span><span>Minitab</span><span>SharePoint</span><span>Visio</span><span>WordPress</span><span>Google Sites</span><span>CorelDRAW</span></div></div>
+        <div class="sk"><h3>Business Intelligence (BI) &amp; Productivity</h3><div class="chips"><span>Power BI</span><span>Excel (Power Query / Pivot)</span><span>Git</span><span>Minitab</span><span>SharePoint</span><span>Visio</span><span>WordPress</span><span>Google Sites</span><span>CorelDRAW</span></div></div>
         <div class="sk"><h3>Certifications</h3><div class="chips"><span>Udacity · AI Programming with Python (2023)</span><span>Web of Science · Introduction to Peer Review (2024)</span><span>Enipro · Data Science &amp; Analytics (2020)</span></div></div>
       </div>
     </div>
@@ -461,7 +462,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
               <p class="t">Network-based formulations and solution algorithm for paratransit districting <span class="tag ok">Published</span></p>
               <p class="a"><u>Okorie, C.</u>, Chen, S., and Sun, Y.</p>
               <p class="v">Transportation Research Part C: Emerging Technologies, 189, 105738</p>
-              <p class="links"><a href="https://trid.trb.org/View/2701451" target="_blank" rel="noopener">TRID record →</a></p>
+              <p class="links"><a href="https://trid.trb.org/View/2701451" target="_blank" rel="noopener">Transport Research International Documentation (TRID) record →</a></p>
             </div>
           </div>
         </div>
@@ -472,7 +473,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
             <div>
               <p class="t">Bi-level optimization for multi-period charging infrastructure planning in waste collection <span class="tag">Submitted</span></p>
               <p class="a"><u>Okorie, C.</u>, Chen, Z.-L., and Sun, Y.</p>
-              <p class="v">IISE Transactions</p>
+              <p class="v">IISE Transactions (Institute of Industrial and Systems Engineers)</p>
             </div>
           </div>
         </div>
@@ -527,8 +528,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="events">
         <article class="event">
           <div class="ev-meta">
-            <p class="ev-when">Oct 4–7, 2026 · Chicago, IL</p>
-            <h3>APTA TRANSform &amp; EXPO</h3>
+            <p class="ev-when">Oct 4–7, 2026 · Chicago, Illinois</p>
+            <h3>American Public Transportation Association (APTA) TRANSform &amp; EXPO</h3>
             <p>Received the Shirley DeLibero Scholarship from the American Public Transportation Foundation on October 6 at the world's largest public transportation showcase.</p>
           </div>
           <div class="ev-photos">
@@ -541,7 +542,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div class="ev-meta">
             <p class="ev-when">Jan 2026 · Washington, D.C.</p>
             <h3>TRB 105th Annual Meeting</h3>
-            <p>Poster: <em>Network-based Formulations and Algorithm for the ADA Paratransit Districting Problem</em>, with S. Chen and Y. Sun, including a real-world application to Boston's MBTA RIDE service.</p>
+            <p>Poster: <em>Network-based Formulations and Algorithm for the ADA Paratransit Districting Problem</em>, with S. Chen and Y. Sun, including a real-world application to Boston's Massachusetts Bay Transportation Authority (MBTA) RIDE service.</p>
           </div>
           <div class="ev-photos">
             <figure style="--ar:.75"><img src="images/events/trb-poster.jpg" alt="Chinonso Okorie standing beside his TRB poster on ADA paratransit districting" loading="lazy" width="900" height="1200"></figure>
@@ -550,8 +551,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </article>
         <article class="event">
           <div class="ev-meta">
-            <p class="ev-when">Oct 2025 · Atlanta, GA</p>
+            <p class="ev-when">Oct 2025 · Atlanta, Georgia</p>
             <h3>INFORMS Annual Meeting</h3>
+            <p class="ev-full">Institute for Operations Research and the Management Sciences</p>
             <p>Presented two posters: <em>Truck Route Optimization for Electrified Municipal Solid Waste Collection</em>, with Y. Sun, and <em>Optimization Models for the ADA Paratransit Districting Problem</em>, with S. Chen and Y. Sun.</p>
           </div>
           <div class="ev-stack">
@@ -570,7 +572,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </article>
         <article class="event">
           <div class="ev-meta">
-            <p class="ev-when">2025 · Atlanta, GA</p>
+            <p class="ev-when">2025 · Atlanta, Georgia</p>
             <h3>IISE Doctoral Colloquium</h3>
             <p>Presented my dissertation plan, <em>Optimization Models for Infrastructure Planning and Districting in Vehicle-Based Municipal Services</em>, as a selected participant.</p>
           </div>
@@ -604,9 +606,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="talks">
         <div class="talk"><p class="venue">TRB 2026<small>105th Annual Meeting · Washington, D.C.</small></p><p>Optimization models for the ADA paratransit districting problem<span>with S. Chen and Y. Sun</span></p></div>
         <div class="talk"><p class="venue">BTR 2026<small>Bridging Transportation Researchers · Online</small></p><p>Network-based formulations and solution algorithm for paratransit districting<span>with Y. Sun</span></p></div>
-        <div class="talk"><p class="venue">INFORMS 2025<small>Annual Meeting · Atlanta, GA</small></p><p>Truck route optimization for electric trucks in solid waste collection<span>with Y. Sun</span></p></div>
-        <div class="talk"><p class="venue">INFORMS 2025<small>Annual Meeting · Atlanta, GA</small></p><p>Network-based formulations and algorithm for the ADA paratransit districting problem<span>with S. Chen and Y. Sun</span></p></div>
-        <div class="talk"><p class="venue">IISE 2025<small>Doctoral Colloquium · Atlanta, GA</small></p><p>Optimization models for charging infrastructure planning and districting in solid waste collection<span>Selected participant</span></p></div>
+        <div class="talk"><p class="venue">INFORMS 2025<small>Annual Meeting · Atlanta, Georgia</small></p><p>Truck route optimization for electric trucks in solid waste collection<span>with Y. Sun</span></p></div>
+        <div class="talk"><p class="venue">INFORMS 2025<small>Annual Meeting · Atlanta, Georgia</small></p><p>Network-based formulations and algorithm for the ADA paratransit districting problem<span>with S. Chen and Y. Sun</span></p></div>
+        <div class="talk"><p class="venue">IISE 2025<small>Doctoral Colloquium · Atlanta, Georgia</small></p><p>Optimization models for charging infrastructure planning and districting in solid waste collection<span>Selected participant</span></p></div>
         <div class="talk"><p class="venue">Big Data Symposium<small>Apr 2025 · FAMU-FSU · American Airlines Advanced Analytics Challenge</small></p><p>Predictive modeling of aircraft turn time pre/post COVID-19: a regression analysis of delay impacts using operational and flight-level data<span>Finalist project</span></p></div>
         <div class="talk"><p class="venue">BTR 2025<small>Bridging Transportation Researchers · Online</small></p><p>Route optimization for electric trucks in solid waste collection: impacts of network representations and new solution algorithms<span>with Y. Sun</span></p></div>
       </div>
@@ -619,7 +621,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <div class="stop-head"><span class="dot"></span><p class="eyebrow">Honors &amp; awards</p><h2>Scholarships &amp; Fellowships</h2></div>
       <div class="awards">
         <div class="award"><p class="amt">$7,500</p><h3>Shirley DeLibero Scholarship</h3><p>American Public Transportation Association (APTA) · 2026–27</p></div>
-        <div class="award"><p class="amt">$5,000</p><h3>FPTA / FTAFC Scholarship</h3><p>Florida Public Transportation Association · 2026–27</p></div>
+        <div class="award"><p class="amt">$5,000</p><h3>Florida Public Transportation Association (FPTA) / Florida Transit Association Finance Corporation (FTAFC) Scholarship</h3><p>2026–27</p></div>
         <div class="award"><p class="amt">$5,000</p><h3>Corning Endowed Doctoral Fellowship</h3><p>FAMU-FSU College of Engineering · 2026–27</p></div>
         <div class="award"><p class="amt">$2,000</p><h3>L3Harris Corporate Scholars Fund Scholarship</h3><p>FAMU-FSU College of Engineering · 2023–24</p></div>
         <div class="award"><p class="amt">$1,250</p><h3>Dr. Yaw Owusu Memorial Scholarship</h3><p>FAMU-FSU College of Engineering · 2024–25</p></div>
@@ -638,18 +640,18 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div class="roles">
             <div class="role"><p class="when">Aug 2025 – present</p><h3>Peer Reviewer, TRB Annual Meeting</h3><p>National Academies of Sciences, Engineering, and Medicine</p></div>
             <div class="role"><p class="when">Jun 2025 – present</p><h3>Peer Reviewer, Bridging Transportation Researchers (BTR) Conference</h3><p>Reviewing manuscripts for technical soundness and methodological rigor</p></div>
-            <div class="role"><p class="when">Oct 2024 – present</p><h3>Chair, Grievance Committee</h3><p>FAMU Graduate Assistants United · chapter representative to the UFF Contract Enforcement Committee</p></div>
-            <div class="role"><p class="when">Sep 2023 – May 2025</p><h3>Public Relations Officer</h3><p>African Graduate Students Association, Florida A&amp;M University</p></div>
+            <div class="role"><p class="when">Oct 2024 – present</p><h3>Chair, Grievance Committee</h3><p>FAMU Graduate Assistants United (GAU) · chapter representative to the United Faculty of Florida (UFF) Contract Enforcement Committee</p></div>
+            <div class="role"><p class="when">Sep 2023 – May 2025</p><h3>Public Relations Officer</h3><p>African Graduate Students Association (AGSA), Florida A&amp;M University</p></div>
           </div>
         </div>
         <div>
           <div class="members">
             <p class="eyebrow">Memberships</p>
             <ul>
-              <li><b>INFORMS</b> · Student Member, 2024–present</li>
-              <li><b>IISE</b> · Graduate Student Member</li>
-              <li><b>NSBE</b> · APEX Member, 2022–present</li>
-              <li><b>IAENG</b> · Member, 2026–present</li>
+              <li><b>Institute for Operations Research and the Management Sciences (INFORMS)</b> · Student Member, 2024–present</li>
+              <li><b>Institute of Industrial and Systems Engineers (IISE)</b> · Graduate Student Member</li>
+              <li><b>National Society of Black Engineers (NSBE)</b> · APEX Member, 2022–present</li>
+              <li><b>International Association of Engineers (IAENG)</b> · Member, 2026–present</li>
             </ul>
           </div>
         </div>
