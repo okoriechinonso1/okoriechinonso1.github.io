@@ -92,7 +92,8 @@ p{margin:0}
 .area p.mine{margin-top:auto;padding-top:10px;border-top:1px dashed var(--rule);color:var(--ink);font-size:.84rem}
 .area p.mine b{color:var(--route);font-weight:600}
 /* news */
-.press{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.press{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media (max-width:980px){.press{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .story{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px}
 .outlet{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;font-family:var(--mono);font-size:.72rem;color:var(--ink-2);letter-spacing:.04em}
 .outlet span:first-child{color:var(--route)}
@@ -123,6 +124,9 @@ p{margin:0}
 .ev-meta h3{font-size:1.3rem;font-weight:750;font-stretch:106%}
 .ev-meta p:last-child{font-size:.9rem;color:var(--ink-2)}
 .ev-photos{display:flex;gap:10px;min-width:0}
+.ev-stack{display:grid;gap:8px;min-width:0}
+.ev-sub{font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.ev-photos + .ev-sub{margin-top:10px}
 .ev-photos figure{margin:0;flex:var(--ar) 1 0;min-width:0;border-radius:12px;overflow:hidden;background:var(--route-soft)}
 .ev-photos img{display:block;width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover;transition:transform .4s ease}
 .ev-photos figure:hover img{transform:scale(1.03)}
@@ -546,12 +550,20 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
           <div class="ev-meta">
             <p class="ev-when">Oct 2025 · Atlanta, GA</p>
             <h3>INFORMS Annual Meeting</h3>
-            <p>Poster: <em>Truck Route Optimization for Electrified Municipal Solid Waste Collection</em>, with Y. Sun, plus a talk on paratransit districting.</p>
+            <p>Presented two posters: <em>Truck Route Optimization for Electrified Municipal Solid Waste Collection</em>, with Y. Sun, and <em>Optimization Models for the ADA Paratransit Districting Problem</em>, with S. Chen and Y. Sun.</p>
           </div>
-          <div class="ev-photos">
-            <figure style="--ar:1.333"><img src="images/events/informs-poster-discussion.jpg" alt="Chinonso Okorie explaining his electric-truck routing poster to attendees at INFORMS 2025" loading="lazy" width="1200" height="900"></figure>
-            <figure style="--ar:.75"><img src="images/events/informs-meeting.jpg" alt="Chinonso Okorie at the INFORMS Annual Meeting sign" loading="lazy" width="900" height="1200"></figure>
-            <figure style="--ar:1.333"><img src="images/events/informs-poster.jpg" alt="Chinonso Okorie beside his INFORMS 2025 poster" loading="lazy" width="1024" height="768"></figure>
+          <div class="ev-stack">
+            <p class="ev-sub">Poster 1 · Electric-truck routing</p>
+            <div class="ev-photos">
+              <figure style="--ar:1.333"><img src="images/events/informs-poster-discussion.jpg" alt="Chinonso Okorie explaining his electric-truck routing poster to attendees at INFORMS 2025" loading="lazy" width="1200" height="900"></figure>
+              <figure style="--ar:.75"><img src="images/events/informs-meeting.jpg" alt="Chinonso Okorie at the INFORMS Annual Meeting sign" loading="lazy" width="900" height="1200"></figure>
+              <figure style="--ar:1.333"><img src="images/events/informs-poster.jpg" alt="Chinonso Okorie beside his INFORMS 2025 electric-truck routing poster" loading="lazy" width="1024" height="768"></figure>
+            </div>
+            <p class="ev-sub">Poster 2 · ADA paratransit districting</p>
+            <div class="ev-photos">
+              <figure style="--ar:1.333"><img src="images/events/informs-paratransit-poster.jpg" alt="Chinonso Okorie beside his INFORMS 2025 poster on optimization models for the ADA paratransit districting problem" loading="lazy" width="1200" height="900"></figure>
+              <figure style="--ar:1.333"><img src="images/events/informs-paratransit-poster-2.jpg" alt="Chinonso Okorie presenting his ADA paratransit districting poster at INFORMS 2025" loading="lazy" width="1200" height="900"></figure>
+            </div>
           </div>
         </article>
         <article class="event">
@@ -627,6 +639,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     <div class="wrap">
       <div class="stop-head"><span class="dot"></span><p class="eyebrow">News &amp; press</p><h2>In the News</h2></div>
       <div class="press">
+        <article class="story">
+          <p class="outlet"><span>FAMU News</span><span>Dec 1, 2026</span></p>
+          <h3><a href="https://news.famu.edu/2026/smart-routes-clean-cities-famu-fsu-researchers-deliver-solutions-for-electric-waste-trucks.php" target="_blank" rel="noopener">Smart Routes, Clean Cities: FAMU-FSU researchers deliver solutions for electric waste trucks</a></h3>
+          <blockquote>“Electric trucks have limited range and require recharging.”</blockquote>
+          <p class="nums"><span>City of Tallahassee data</span><span><b>≤2%</b> from optimal</span><span>Costs through <b>2045</b></span></p>
+          <a class="more" href="https://news.famu.edu/2026/smart-routes-clean-cities-famu-fsu-researchers-deliver-solutions-for-electric-waste-trucks.php" target="_blank" rel="noopener">Read article →</a>
+        </article>
         <article class="story">
           <p class="outlet"><span>FAMU-FSU College of Engineering</span><span>Oct 13, 2026</span></p>
           <h3><a href="https://eng.famu.fsu.edu/news/smart-routes-clean-cities-famu-fsu-engineers-build-route-planning-tools-electric-garbage" target="_blank" rel="noopener">Smart Routes, Clean Cities: FAMU-FSU engineers build route-planning tools for electric garbage trucks</a></h3>
